@@ -4,5 +4,7 @@
      Usage: list [OPTIONS]
 
      Options:
-       --help                 Show this message and exit.
-
+       --module TEXT            Option with module name. [ Required Option]
+       --tag TEXT
+       --value TEXT
+       --help                   Show this message and exit.
