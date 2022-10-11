@@ -7,7 +7,7 @@
        --module TEXT            Option with module name. [ Required Option]             
        --help                   Show this message and exit.
 
-## Exemple
+## Exemple [package]
      $> linuxp add --module package
 
 - **PACKAGE TAG [DEFAULT]**:
@@ -31,3 +31,47 @@
 - **PACKAGE NAME:** * [ Option Required ]
     - *Example*: 
         - ``You choose``
+
+## Exemple [alias]
+     $> linuxp add --module alias
+
+- **ALIAS TAG [DEFAULT]:**:
+    - *Example*: 
+        - ``You choose``
+
+- **ALIAS COMMAND:** * [ Option Required ]
+    - *Example*: 
+        - ``You choose``
+
+- **ALIAS BODY:** * [ Option Required ]
+    - *Example*: 
+        - ``You choose``
+
+## Exemple [script]
+     $> linuxp add --module script
+
+- **SCRIPT tag [DEFAULT]:**:
+    - *Example*: 
+        - ``You choose``
+
+- **SCRIPT TYPE:** * [ Option Required ]
+    - *Example*: 
+        - ``shell`` * [ Fixed argument ]
+        - ``python`` * [ Fixed argument ]
+        - ``python3`` * [ Fixed argument ]
+        - ``ruby`` * [ Fixed argument ]
+
+- **SCRIPT NAME:** * [ Option Required ]
+    - *Example*: 
+        - ``You choose``
+
+- **SCRIPT SHEBANG:**
+    - *Example*: 
+        - ``#!/bin/bash``
+        - ``#!/usr/bin/env python``
+        - ``#!/usr/bin/env python3``
+        - ``#!/usr/bin/env ruby``
+
+- **SCRIPT BODY:** * [ Option Required ]
+    - *Example*: 
+        - ``echo 'LinuxProfile!'``
