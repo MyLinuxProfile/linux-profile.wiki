@@ -50,7 +50,7 @@
 ## Exemple [script]
      $> linuxp add --module script
 
-- **SCRIPT tag [DEFAULT]:**:
+- **SCRIPT TAG [DEFAULT]:**:
     - *Example*: 
         - ``You choose``
 
