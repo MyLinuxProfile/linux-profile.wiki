@@ -1,8 +1,8 @@
 ## Module
 - *Example*: 
-  - ``package``     * [ Fixed text]
-  - ``alias``       * [ Fixed text]
-  - ``script``      * [ Fixed text]
+  - ``package``     * [ Fixed argument]
+  - ``alias``       * [ Fixed argument]
+  - ``script``      * [ Fixed argument]
 
 ## Tag
 - *Example*: 
