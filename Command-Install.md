@@ -5,7 +5,7 @@
 
      Options:
        --module TEXT            Option with module name. [ Required Option]
-       --tag
-       --value
+       --tag TEXT
+       --value TEXT
        --help                   Show this message and exit.
 
