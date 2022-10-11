@@ -1,3 +1,5 @@
+## Usage
+     
      $> linuxp init --help
      Usage: init [OPTIONS]
 
