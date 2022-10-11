@@ -4,5 +4,8 @@
      Usage: install [OPTIONS]
 
      Options:
-       --help                 Show this message and exit.
+       --module TEXT            Option with module name. [ Required Option]
+       --tag
+       --value
+       --help                   Show this message and exit.
 
