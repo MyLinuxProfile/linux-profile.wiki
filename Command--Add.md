@@ -1,3 +1,7 @@
+## Resume
+
+Parameter used to add a new item to the list in your profile file.
+
 ## Usage
 
      $> linuxp add --help
