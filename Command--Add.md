@@ -5,11 +5,16 @@ Parameter used to add a new item to the list in your profile file.
 ## Usage
 
      $> linuxp add --help
-     Usage: add [OPTIONS]
 
-     Options:
-       --module TEXT            Option with module name. [package, alias, script]*Fixed argument       
-       --help                   Show this message and exit.
+     Documented commands (type help <topic>):
+     ========================================
+      Usage: add [OPTIONS]
+
+      Options:
+        --module TEXT [Prefix --m]      Option with module name. [Fixed argument: *package, *alias, *script]
+        --help                          Show this message and exit.
+
+     ========================================
 
 ## Exemple [package]
      $> linuxp add --module package
