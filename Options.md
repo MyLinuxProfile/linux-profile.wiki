@@ -7,7 +7,7 @@
 | ``script``	     | * [ Fixed argument] |
 
 <details>
-  <summary>Profile storage tree view</summary>
+  <summary>Profile storage view</summary>
 
 ![](https://github.com/MyLinuxProfile/linux-profile/blob/master/docs/tree-module.png?raw=true)
 
@@ -20,7 +20,7 @@
 | ``whatever``	     | [ Any text argument ] |
 
 <details>
-  <summary>Profile storage tree view</summary>
+  <summary>Profile storage view</summary>
 
 ![](https://github.com/MyLinuxProfile/linux-profile/blob/master/docs/tree-module-tag.png?raw=true)
 
@@ -33,7 +33,7 @@
 | ``whatever``	     | [ Any text argument ] |
 
 <details>
-  <summary>Profile storage tree view</summary>
+  <summary>Profile storage view</summary>
 
 ![](https://github.com/MyLinuxProfile/linux-profile/blob/master/docs/tree-module-tag-value.png?raw=true)
 
