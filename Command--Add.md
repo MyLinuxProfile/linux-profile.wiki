@@ -4,7 +4,7 @@
      Usage: add [OPTIONS]
 
      Options:
-       --module TEXT            Option with module name. [ Required Option]             
+       --module TEXT            Option with module name. [package, alias, script]*Fixed argument       
        --help                   Show this message and exit.
 
 ## Exemple [package]
