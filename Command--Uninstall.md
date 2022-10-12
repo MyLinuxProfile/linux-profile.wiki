@@ -1,3 +1,7 @@
+## Resume
+
+Command used to uninstall items. Be very careful when running.
+
 ## Usage
      
      $> linuxp uninstall --help
