@@ -16,7 +16,7 @@
 | Zypper	         | `zypper install curl git` |
 
 
-### 2. Downloading linux_profile core
+### 2. Downloading core
 
 | Method             | Command                                                                                      |
 | :----------------: | :------------------------------------------------------------------------------------------: |
