@@ -1,3 +1,7 @@
+## Resume
+
+Lists all modules in the terminal and can also apply filters to find items.
+
 ## Usage
      
      $> linuxp list --help
