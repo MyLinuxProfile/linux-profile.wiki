@@ -1,3 +1,7 @@
+## Resume
+
+This parameter is used to install the modules, package, alias and script.
+
 ## Usage
      
      $> linuxp install --help
