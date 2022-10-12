@@ -1,3 +1,7 @@
+## Resume
+
+Initial configuration of profile files and server connection.
+
 ## Usage
      
      $> linuxp init --help
