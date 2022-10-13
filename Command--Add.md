@@ -11,8 +11,8 @@ Parameter used to add a new item to the list in your profile file.
       Usage: add [OPTIONS]
 
       Options:
-        --module TEXT [Prefix --m]      Option with module name. [Fixed argument: *package, *alias, *script]
-        --help                          Show this message and exit.
+        --module TEXT [Prefix -m]      Option with module name. [Fixed argument: *package, *alias, *script]
+        --help        [Prefix -h]      Show this message and exit.
 
      ========================================
 
