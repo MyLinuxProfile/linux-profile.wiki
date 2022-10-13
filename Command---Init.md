@@ -11,7 +11,7 @@ Initial configuration of profile files and server connection.
       Usage: init [OPTIONS]
 
       Options:
-        --help                          Show this message and exit.
+        --help        [Prefix -h]      Show this message and exit.
 
      ========================================
 
