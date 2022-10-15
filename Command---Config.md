@@ -8,7 +8,7 @@ Configuration of profile files and server connection.
 
      Documented commands (type help <topic>):
      ========================================
-      Usage: init [OPTIONS]
+      Usage: config [OPTIONS]
 
       Options:
         --get TEXT                     URL of your profile file to download and sync in the current project.
