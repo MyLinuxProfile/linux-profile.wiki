@@ -8,12 +8,13 @@ Parameter used to add a new item to the list in your profile file.
 
      Documented commands (type help <topic>):
      ========================================
-      Usage: add [OPTIONS]
+      Usage: linuxp add [-h] -m {package,alias,script}
 
-      Options:
-        --module TEXT [Prefix -m]      Option with module name. [Fixed argument: *package, *alias, *script]
+      Optional arguments:
         --help        [Prefix -h]      Show this message and exit.
 
+      Parameters:
+        --module TEXT [Prefix -m]      Option with module name. [Fixed argument: *package, *alias, *script]
      ========================================
 
 ## Exemple [package]
