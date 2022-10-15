@@ -7,7 +7,7 @@ Lists all modules in the terminal and can also apply filters to find items.
      $> linuxp list --help
 
      ========================================
-      [Usage: list [OPTIONS]](usage: linuxp list [-h] -m {package,alias,script} [-t TAG] [-i ITEM])
+      Usage: list [OPTIONS]](usage: linuxp list [-h] -m {package,alias,script} [-t TAG] [-i ITEM]
 
       optional arguments:
         --help        [Prefix -h]      Show this message and exit.
