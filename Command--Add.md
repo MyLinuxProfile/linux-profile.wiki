@@ -28,14 +28,15 @@ Parameter used to add a new item to the list in your profile file.
         - ``apt-get`` * [ Fixed argument ]
         - ``apt`` * [ Fixed argument ]
         - ``snap`` * [ Fixed argument ]
-        - ``deb`` * [ Fixed argument ]
-        - ``shell`` * [ Fixed argument ]
+        - ``yum`` * [ Fixed argument ]
         - ``dnf`` * [ Fixed argument ]
         - ``pacman`` * [ Fixed argument ]
         - ``zypper`` * [ Fixed argument ]
         - ``spack`` * [ Fixed argument ]
         - ``brew`` * [ Fixed argument ]
         - ``pip`` * [ Fixed argument ]
+        - ``shell`` * [ Fixed argument ]
+        - ``deb`` * [ Fixed argument ]
 
 - **PACKAGE NAME:** * [ Option Required ]
     - *Example*: 
