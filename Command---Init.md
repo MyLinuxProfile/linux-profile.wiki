@@ -1,16 +1,17 @@
 ## Resume
 
-Initial configuration of profile files and server connection.
+Configuration of profile files and server connection.
 
 ## Usage
      
-     $> linuxp init --help
+     $> linuxp config --help
 
      Documented commands (type help <topic>):
      ========================================
       Usage: init [OPTIONS]
 
       Options:
+        --get TEXT                     URL of your profile file to download and sync in the current project.
         --help        [Prefix -h]      Show this message and exit.
 
      ========================================
