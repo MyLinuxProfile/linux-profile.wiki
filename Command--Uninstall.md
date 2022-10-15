@@ -6,7 +6,6 @@ Command used to uninstall items. Be very careful when running.
      
      $> linuxp uninstall --help
 
-     Documented commands (type help <topic>):
      ========================================
       Usage: uninstall [OPTIONS]](usage: install list [-h] -m {package,alias,script} [-t TAG] [-i ITEM]
 
