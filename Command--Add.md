@@ -6,7 +6,6 @@ Parameter used to add a new item to the list in your profile file.
 
      $> linuxp add --help
 
-     Documented commands (type help <topic>):
      ========================================
       Usage: linuxp add [-h] -m {package,alias,script}
 
