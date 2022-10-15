@@ -6,13 +6,13 @@ Configuration of profile files and server connection.
      
      $> linuxp config --help
 
-     Documented commands (type help <topic>):
      ========================================
-      Usage: config [OPTIONS]
+      Usage: linuxp config [-h] [--get GET]
 
-      Options:
-        --get TEXT                     URL of your profile file to download and sync in the current project.
+      Optional arguments:
         --help        [Prefix -h]      Show this message and exit.
 
+      Parameters:
+        --get TEXT                     URL of your profile file to download and sync in the current project
      ========================================
 
